@@ -1,0 +1,130 @@
+# Sensitive Configuration
+config.ini
+.env
+.env.local
+.env.production
+*.ini
+!config.example.ini
+
+# API Credentials
+.procore/
+~/.procore/
+*_token.txt
+*_secret.txt
+credentials.json
+secrets.json
+
+# Export Data (may contain sensitive info)
+exports/
+!exports/.gitkeep
+export_*/
+*.json
+!package.json
+!tsconfig.json
+!composer.json
+
+# Logs
+logs/
+*.log
+*.audit
+*.pid
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+.hypothesis/
+.tox/
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+cache/
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# Archive files
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Test coverage
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Documentation build
+docs/_build/
+site/
+
+# Node (if web interface added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+.Trash-*
+
+# Project specific
+CLI_LOG.txt
+*_handoff/
+*_production/
+company_data/
+project_data/
+vendor_data/
